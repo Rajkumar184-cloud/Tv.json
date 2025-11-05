@@ -1,0 +1,264 @@
+{
+  "channels": [
+    {
+      "name": "LALIGA Live 1",
+      "group": "Sports",
+      "logo": "https://tstatic.akash-go.com/cms-ui/images/custom-content/1758717213355.png",
+      "type": "mpd",
+      "license_type": "com.widevine.alpha",
+      "license_key": "https://dth.nettv.fun/lic.php?ic=e7eb2b46-bc76",
+      "url": "https://owrcovcrpy.gpcdn.net/bpk-tv/1730/output/index.mpd"
+    },
+    {
+      "name": "LALIGA Live 2",
+      "group": "Sports",
+      "logo": "https://tstatic.akash-go.com/cms-ui/images/custom-content/1758717245727.png",
+      "type": "mpd",
+      "license_type": "com.widevine.alpha",
+      "license_key": "https://dth.nettv.fun/lic.php?ic=e864851a-be2b",
+      "url": "https://owrcovcrpy.gpcdn.net/bpk-tv/1731/output/index.mpd"
+    },
+    {
+      "name": "BTV",
+      "group": "Entertainment",
+      "logo": "https://tstatic.akash-go.com/cms-ui/images/custom-content/1735561595482.png",
+      "type": "m3u8",
+      "url": "https://owrcovcrpy.gpcdn.net/bpk-tv/1709/output/index.m3u8"
+    },
+    {
+      "name": "Deepto TV HD",
+      "group": "Entertainment",
+      "logo": "https://tstatic.akash-go.com/cms-ui/images/custom-content/1742713000749.png",
+      "type": "m3u8",
+      "url": "https://owrcovcrpy.gpcdn.net/bpk-tv/1711/output/index.m3u8"
+    },
+    {
+      "name": "Jamuna TV",
+      "group": "News",
+      "logo": "https://tstatic.akash-go.com/cms-ui/images/custom-content/1735560213832.png",
+      "type": "m3u8",
+      "url": "https://owrcovcrpy.gpcdn.net/bpk-tv/1701/output/index.m3u8"
+    },
+    {
+      "name": "Sony AATH",
+      "group": "Entertainment",
+      "logo": "https://tstatic.akash-go.com/cms-ui/images/custom-content/1739906659479.png",
+      "type": "mpd",
+      "license_type": "com.widevine.alpha",
+      "license_key": "https://dth.nettv.fun/lic.php?ic=70f9fa1f-38af",
+      "url": "https://owrcovcrpy.gpcdn.net/bpk-tv/1732/output/index.mpd"
+    },
+    {
+      "name": "Sony Sports TEN 5",
+      "group": "Sports",
+      "logo": "https://tstatic.akash-go.com/cms-ui/images/custom-content/1739906861365.png",
+      "type": "mpd",
+      "license_type": "com.widevine.alpha",
+      "license_key": "https://dth.nettv.fun/lic.php?ic=2659ffb3-2b08",
+      "url": "https://owrcovcrpy.gpcdn.net/bpk-tv/1717/output/index.mpd"
+    },
+    {
+      "name": "Sony Sports TEN 1",
+      "group": "Sports",
+      "logo": "https://tstatic.akash-go.com/cms-ui/images/custom-content/1739906901952.png",
+      "type": "mpd",
+      "license_type": "com.widevine.alpha",
+      "license_key": "https://dth.nettv.fun/lic.php?ic=35fee7f3-d55d",
+      "url": "https://owrcovcrpy.gpcdn.net/bpk-tv/1719/output/index.mpd"
+    },
+    {
+      "name": "ZEE BANGLA",
+      "group": "Entertainment",
+      "logo": "https://tstatic.akash-go.com/cms-ui/images/custom-content/1735046738565.png",
+      "type": "mpd",
+      "license_type": "com.widevine.alpha",
+      "license_key": "https://dth.nettv.fun/lic.php?ic=8f95c9cd-6940",
+      "url": "https://owrcovcrpy.gpcdn.net/bpk-tv/1714/output/index.mpd"
+    },
+    {
+      "name": "ATN News",
+      "group": "News",
+      "logo": "https://tstatic.akash-go.com/cms-ui/images/custom-content/1739962961772.png",
+      "type": "m3u8",
+      "url": "https://owrcovcrpy.gpcdn.net/bpk-tv/1706/output/index.m3u8"
+    },
+    {
+      "name": "Bangla Vision",
+      "group": "Entertainment",
+      "logo": "https://tstatic.akash-go.com/cms-ui/images/custom-content/1735561344354.png",
+      "type": "m3u8",
+      "url": "https://owrcovcrpy.gpcdn.net/bpk-tv/1715/output/index.m3u8"
+    },
+    {
+      "name": "Channel 24 HD",
+      "group": "News",
+      "logo": "https://tstatic.akash-go.com/cms-ui/images/custom-content/1735556516924.png",
+      "type": "m3u8",
+      "url": "https://owrcovcrpy.gpcdn.net/bpk-tv/1703/output/index.m3u8"
+    },
+    {
+      "name": "Star Sports 1 HD",
+      "group": "Sports",
+      "logo": "https://tstatic.akash-go.com/cms-ui/images/custom-content/1754631932246.png",
+      "type": "mpd",
+      "license_type": "com.widevine.alpha",
+      "license_key": "https://dth.nettv.fun/lic.php?ic=f9e1c145-b66f",
+      "url": "https://owrcovcrpy.gpcdn.net/bpk-tv/1720/output/index.mpd"
+    },
+    {
+      "name": "Ekattor HD",
+      "group": "News",
+      "logo": "https://tstatic.akash-go.com/cms-ui/images/custom-content/1739963327549.png",
+      "type": "m3u8",
+      "url": "https://owrcovcrpy.gpcdn.net/bpk-tv/1705/output/index.m3u8"
+    },
+    {
+      "name": "Al Jazeera",
+      "group": "Entertainment",
+      "logo": "https://tstatic.akash-go.com/cms-ui/images/custom-content/1735547218986.png",
+      "type": "m3u8",
+      "url": "https://owrcovcrpy.gpcdn.net/bpk-tv/1721/output/index.m3u8"
+    },
+    {
+      "name": "Independent TV",
+      "group": "News",
+      "logo": "https://tstatic.akash-go.com/cms-ui/images/custom-content/1739964387847.png",
+      "type": "m3u8",
+      "url": "https://owrcovcrpy.gpcdn.net/bpk-tv/1704/output/index.m3u8"
+    },
+    {
+      "name": "Jalsha Movies",
+      "group": "Movies",
+      "logo": "https://tstatic.akash-go.com/cms-ui/images/custom-content/1739965013824.png",
+      "type": "mpd",
+      "license_type": "com.widevine.alpha",
+      "license_key": "https://dth.nettv.fun/lic.php?ic=dd5030d1-5cc8",
+      "url": "https://owrcovcrpy.gpcdn.net/bpk-tv/1724/output/index.mpd"
+    },
+    {
+      "name": "NTV",
+      "group": "Entertainment",
+      "logo": "https://tstatic.akash-go.com/cms-ui/images/custom-content/1735560841094.png",
+      "type": "m3u8",
+      "url": "https://owrcovcrpy.gpcdn.net/bpk-tv/1716/output/index.m3u8"
+    },
+    {
+      "name": "Somoy TV",
+      "group": "News",
+      "logo": "https://tstatic.akash-go.com/cms-ui/images/custom-content/1735560559088.png",
+      "type": "m3u8",
+      "url": "https://owrcovcrpy.gpcdn.net/bpk-tv/1702/output/index.m3u8"
+    },
+    {
+      "name": "STAR GOLD",
+      "group": "Movies",
+      "logo": "https://tstatic.akash-go.com/cms-ui/images/custom-content/1735554654688.png",
+      "type": "mpd",
+      "license_type": "com.widevine.alpha",
+      "license_key": "https://dth.nettv.fun/lic.php?ic=ssuwd28er-ihda",
+      "url": "https://owrcovcrpy.gpcdn.net/bpk-tv/1729/output/index.mpd"
+    },
+    {
+      "name": "Star Jalsha HD",
+      "group": "Entertainment",
+      "logo": "https://tstatic.akash-go.com/cms-ui/images/custom-content/1740372275659.png",
+      "type": "mpd",
+      "license_type": "com.widevine.alpha",
+      "license_key": "https://dth.nettv.fun/lic.php?ic=3c65b579-5825",
+      "url": "https://owrcovcrpy.gpcdn.net/bpk-tv/1713/output/index.mpd"
+    },
+    {
+      "name": "Star Movies HD",
+      "group": "Movies",
+      "logo": "https://tstatic.akash-go.com/cms-ui/images/custom-content/1735048740482.png",
+      "type": "mpd",
+      "license_type": "com.widevine.alpha",
+      "license_key": "https://dth.nettv.fun/lic.php?ic=0f2ba568-bf5b",
+      "url": "https://owrcovcrpy.gpcdn.net/bpk-tv/1725/output/index.mpd"
+    },
+    {
+      "name": "Star Sports Select 1 HD",
+      "group": "Sports",
+      "logo": "https://tstatic.akash-go.com/cms-ui/images/custom-content/1735043602147.png",
+      "type": "mpd",
+      "license_type": "com.widevine.alpha",
+      "license_key": "https://dth.nettv.fun/lic.php?ic=120d3fdc-8b3e",
+      "url": "https://owrcovcrpy.gpcdn.net/bpk-tv/1708/output/index.mpd"
+    },
+    {
+      "name": "Star Sports Select 2 HD",
+      "group": "Sports",
+      "logo": "https://tstatic.akash-go.com/cms-ui/images/custom-content/1735045174734.png",
+      "type": "mpd",
+      "license_type": "com.widevine.alpha",
+      "license_key": "https://dth.nettv.fun/lic.php?ic=26ba8aaf-c2cf",
+      "url": "https://owrcovcrpy.gpcdn.net/bpk-tv/1710/output/index.mpd"
+    },
+    {
+      "name": "Euro Sports HD",
+      "group": "Sports",
+      "logo": "https://tstatic.akash-go.com/cms-ui/images/custom-content/1735045577141.png",
+      "type": "mpd",
+      "license_type": "com.widevine.alpha",
+      "license_key": "https://dth.nettv.fun/lic.php?ic=df67fc1a-01d1",
+      "url": "https://owrcovcrpy.gpcdn.net/bpk-tv/1712/output/index.mpd"
+    },
+    {
+      "name": "Zee Bangla Sonar",
+      "group": "Movies",
+      "logo": "https://tstatic.akash-go.com/cms-ui/images/custom-content/1756017364619.png",
+      "type": "mpd",
+      "license_type": "com.widevine.alpha",
+      "license_key": "https://dth.nettv.fun/lic.php?ic=35ec6c98-c95e",
+      "url": "https://owrcovcrpy.gpcdn.net/bpk-tv/1728/output/index.mpd"
+    },
+    {
+      "name": "Sony Sports TEN 2",
+      "group": "Sports",
+      "logo": "https://tstatic.akash-go.com/cms-ui/images/custom-content/1739907006666.png",
+      "type": "mpd",
+      "license_type": "com.widevine.alpha",
+      "license_key": "https://dth.nettv.fun/lic.php?ic=f352d057-1907",
+      "url": "https://owrcovcrpy.gpcdn.net/bpk-tv/1726/output/index.mpd"
+    },
+    {
+      "name": "Sony Entertainment",
+      "group": "Entertainment",
+      "logo": "https://tstatic.akash-go.com/cms-ui/images/custom-content/1740380280065.png",
+      "type": "mpd",
+      "license_type": "com.widevine.alpha",
+      "license_key": "https://dth.nettv.fun/lic.php?ic=368f3847-ed5e",
+      "url": "https://owrcovcrpy.gpcdn.net/bpk-tv/1718/output/index.mpd"
+    },
+    {
+      "name": "ATN Bangla",
+      "group": "Entertainment",
+      "logo": "https://tstatic.akash-go.com/cms-ui/images/custom-content/1740553740665.png",
+      "type": "m3u8",
+      "url": "https://owrcovcrpy.gpcdn.net/bpk-tv/1722/output/index.m3u8"
+    },
+    {
+      "name": "Channel I HD",
+      "group": "Entertainment",
+      "logo": "https://tstatic.akash-go.com/cms-ui/images/custom-content/1740567626692.png",
+      "type": "m3u8",
+      "url": "https://owrcovcrpy.gpcdn.net/bpk-tv/1723/output/index.m3u8"
+    },
+    {
+      "name": "Ten Cricket",
+      "group": "Sports",
+      "logo": "https://tstatic.akash-go.com/cms-ui/images/custom-content/1745304841482.png",
+      "type": "mpd",
+      "license_type": "com.widevine.alpha",
+      "license_key": "https://dth.nettv.fun/lic.php?ic=801c26dd-8035",
+      "url": "https://owrcovcrpy.gpcdn.net/bpk-tv/1727/output/index.mpd"
+    },
+    {
+      "name": "SRK TV",
+      "group": "Entertainment",
+      "logo": "https://tstatic.akash-go.com/cms-ui/images/custom-content/1746005940155.png",
+      "type": "m3u8",
+      "url": "https://srknowapp.ncare.live/srktvhlswodrm/srktv.stream/playlist.m3u8"
+    }
+  ]
+}
